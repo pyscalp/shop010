@@ -1,0 +1,6 @@
+<!-- public/images/placeholder-2.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#D1FAE5"/>
+<rect x="100" y="75" width="200" height="150" fill="#10B981"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#FFFFFF">Image 2</text>
+</svg>
